@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>PACKSWAVE × BENWAVE</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial,sans-serif;
+  background:#050805;
+  color:#fff;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:10;
+  padding:20px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#050805ee;
+  border-bottom:1px solid #183d1c;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:900;
+}
+
+.logo span,
+.green{
+  color:#39ff14;
+}
+
+nav{
+  display:flex;
+  gap:20px;
+}
+
+nav a{
+  color:#bbb;
+  text-decoration:none;
+  font-size:13px;
+}
+
+nav a:hover{
+  color:#39ff14;
+}
+
+.hero{
+  min-height:90vh;
+  padding:100px 7%;
+  display:flex;
+  align-items:center;
+  background:
+    radial-gradient(circle at 80% 50%,#155c1c,transparent 30%),
+    #050805;
+}
+
+.hero small{
+  color:#39ff14;
+  letter-spacing:5px;
+}
+
+.hero h1{
+  font-size:clamp(55px,12vw,130px);
+  line-height:.8;
+  margin:25px 0;
+}
+
+.hero p{
+  max-width:650px;
+  color:#91a091;
+  font-size:18px;
+  line-height:1.7;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:15px 25px;
+  background:#39ff14;
+  color:#031003;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+section{
+  padding:85px 7%;
+  border-top:1px solid #153619;
+}
+
+.title{
+  color:#39ff14;
+  letter-spacing:4px;
+  font-size:11px;
+}
+
+h2{
+  font-size:55px;
+  margin:15px 0 20px;
+}
+
+.text{
+  color:#929f92;
+  max-width:700px;
+  line-height:1.8;
+}
+
+/* ARTIST */
+
+.artist{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+  margin-top:40px;
+}
+
+.artist-box{
+  min-height:300px;
+  padding:35px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  border:1px solid #1b451f;
+  border-radius:15px;
+  background:
+    linear-gradient(transparent,#050805),
+    #101610;
+}
+
+.artist-box h3{
+  font-size:32px;
+  color:#39ff14;
+}
+
+/* MUSIC */
+
+.music{
+  background:#080d08;
+}
+
+.song{
+  max-width:800px;
+  margin-top:35px;
+  padding:30px;
+  border:1px solid #245b2a;
+  border-radius:15px;
+  background:#0b120b;
+}
+
+.song h3{
+  font-size:26px;
+  margin-bottom:8px;
+}
+
+.song p{
+  color:#879487;
+}
+
+audio{
+  width:100%;
+  margin-top:20px;
+}
+
+/* CARDS */
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:40px;
+}
+
+.card{
+  padding:30px;
+  background:#0a100a;
+  border:1px solid #193d1d;
+  border-radius:12px;
+}
+
+.card strong{
+  color:#39ff14;
+  font-size:30px;
+}
+
+.card h3{
+  margin:15px 0 8px;
+}
+
+/* EVENTS */
+
+.event{
+  max-width:850px;
+  margin-top:35px;
+  display:flex;
+  justify-content:space-between;
+  padding:25px;
+  background:#0a100a;
+  border:1px solid #193d1d;
+  border-radius:12px;
+}
+
+.event span{
+  color:#39ff14;
+}
+
+/* CONTACT */
+
+.contact{
+  text-align:center;
+  background:
+    radial-gradient(circle,#123c16,#050805 65%);
+}
+
+.contact .text{
+  margin:auto;
+}
+
+.phone{
+  display:inline-block;
+  margin-top:25px;
+  font-size:28px;
+  font-weight:bold;
+  color:#39ff14;
+  text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+  padding:35px 7%;
+  display:flex;
+  justify-content:space-between;
+  color:#718071;
+  border-top:1px solid #183a1b;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+  header{
+    padding:18px 5%;
+  }
+
+  nav{
+    gap:8px;
+  }
+
+  nav a{
+    font-size:10px;
+  }
+
+  .hero{
+    padding:80px 6%;
+  }
+
+  .artist,
+  .cards{
+    grid-template-columns:1fr;
+  }
+
+  h2{
+    font-size:42px;
+  }
+
+  .event{
+    display:block;
+  }
+
+  footer{
+    display:block;
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">
+    PACKS<span>WAVE</span>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#artist">Artist</a>
+    <a href="#music">Music</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+  <div>
+
+    <small>PACKSWAVE × BENWAVE</small>
+
+    <h1>
+      FEEL<br>
+      THE<br>
+      <span class="green">WAVE.</span>
+    </h1>
+
+    <p>
+      Music, creativity and entertainment.
+      Welcome to the official PACKSWAVE × BENWAVE
+      digital experience.
+    </p>
+
+    <a href="#music" class="btn">
+      EXPLORE MUSIC →
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- ARTIST -->
+
+<section id="artist">
+
+  <div class="title">THE ARTIST</div>
+
+  <h2>
+    Meet <span class="green">BENWAVE.</span>
+  </h2>
+
+  <p class="text">
+    A creative artist bringing energy, sound and
+    originality to the PACKSWAVE movement.
+  </p>
+
+  <div class="artist">
+
+    <div class="artist-box">
+      <h3>BENWAVE</h3>
+      <p>Artist • Music • Creativity</p>
+    </div>
+
+    <div class="artist-box">
+      <h3>PACKSWAVE</h3>
+      <p>The movement behind the sound.</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- MUSIC -->
+
+<section class="music" id="music">
+
+  <div class="title">LATEST MUSIC</div>
+
+  <h2>
+    Press <span class="green">play.</span>
+  </h2>
+
+  <p class="text">
+    Add your own music file below and visitors
+    will be able to play it directly from the website.
+  </p>
+
+  <div class="song">
+
+    <h3>🎵 BENWAVE — Latest Track</h3>
+
+    <p>Official PACKSWAVE release</p>
+
+    <audio controls>
+      <source src="song.mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio>
+
+  </div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section>
+
+  <div class="title">WHAT WE DO</div>
+
+  <h2>
+    More than <span class="green">music.</span>
+  </h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <strong>01</strong>
+      <h3>Music</h3>
+      <p class="text">
+        Discover songs, sounds and new releases.
+      </p>
+    </div>
+
+    <div class="card">
+      <strong>02</strong>
+      <h3>Creative Work</h3>
+      <p class="text">
+        Build creative projects and showcase talent.
+      </p>
+    </div>
+
+    <div class="card">
+      <strong>03</strong>
+      <h3>Community</h3>
+      <p class="text">
+        Bring music lovers and creators together.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- EVENTS -->
+
+<section id="events">
+
+  <div class="title">UPCOMING</div>
+
+  <h2>
+    Events & <span class="green">Shows.</span>
+  </h2>
+
+  <div class="event">
+    <div>
+      <h3>PACKSWAVE Live</h3>
+      <p class="text">
+        Music and entertainment experience
+      </p>
+    </div>
+
+    <span>COMING SOON</span>
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <div class="title">CONTACT</div>
+
+  <h2>
+    Join the <span class="green">Wave.</span>
+  </h2>
+
+  <p class="text">
+    For music, collaborations, bookings or enquiries,
+    contact PACKSWAVE × BENWAVE.
+  </p>
+
+  <a href="tel:0747271046" class="phone">
+    0747271046
+  </a>
+
+  <br>
+
+  <a href="tel:0747271046" class="btn">
+    CALL PACKSWAVE
+  </a>
+
+</section>
+
+
+<footer>
+
+  <div class="logo">
+    PACKS<span>WAVE</span> × BENWAVE
+  </div>
+
+  <div>
+    © 2026 PACKSWAVE
+  </div>
+
+</footer>
+
+</body>
+</html>
